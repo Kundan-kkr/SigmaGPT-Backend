@@ -17,7 +17,13 @@ const app = express();
 const PORT = 8080;
 
 app.use(express.json());
-app.use(cors());
+
+app.use(cors({
+  origin: [
+    "http://localhost:5173/",  // vite Local development host
+    "https://sigma-gpt-frontend-ochre.vercel.app/"   // production host
+  ]
+}));
 
 app.use("/api", chatRoutes);
 
