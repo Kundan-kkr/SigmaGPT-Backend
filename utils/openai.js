@@ -99,7 +99,7 @@ const getOpenAIAPIResponse = async (message) => {
 
     console.log("Groq API Response Status:", response.status);
 
-   // console.log("Model Used:", data.model);
+    console.log("Model Used:", data.model);
 
     const replyText = data?.choices?.[0]?.message?.content;
 
